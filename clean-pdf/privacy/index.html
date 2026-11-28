@@ -67,7 +67,7 @@
   </header>
 
   <div class="box">
-    <p>Clean PDF는 사용자의 개인정보를 모으지 않습니다. 노트와 설정은 사용자의 Mac에만 저장되며, 개발자에게 전송되지 않습니다. AI 기능을 쓸 때만, 사용자가 동의한 뒤 사용자가 고른 AI 회사로 필요한 내용이 직접 전송됩니다.</p>
+    <p>Clean PDF는 사용자의 개인정보를 모으지 않습니다. 노트와 설정은 사용자의 Mac(iCloud 동기화를 켜면 사용자의 iCloud)에만 저장되며, 개발자에게 전송되지 않습니다. AI 기능을 쓸 때만, 사용자가 동의한 뒤 사용자가 고른 AI 회사로 필요한 내용이 직접 전송됩니다.</p>
   </div>
 
   <h2>1. 개발자가 모으는 정보</h2>
@@ -81,6 +81,9 @@
     <li>AI 회사의 API 키: macOS 키체인에 저장되며 앱 밖으로 나가지 않습니다(해당 AI 회사에 요청을 보낼 때 인증용으로만 쓰임).</li>
   </ul>
   <p>이 정보는 앱 안에서 지우거나 앱을 삭제하면 사라집니다. 설정 &gt; AI &gt; 대화 기록에서 AI 대화를 모두 지울 수 있습니다.</p>
+
+  <h2>2-1. iCloud 동기화를 켠 경우</h2>
+  <p>설정 &gt; 일반 &gt; iCloud 동기화는 처음에 꺼져 있습니다. 켜면 PDF·주석·폴더·쓰레기통 정보가 사용자의 Apple 계정 iCloud에 저장되어, 같은 계정으로 로그인한 다른 Mac과 맞춰집니다. 이 정보는 Apple이 사용자의 iCloud 약관과 <a href="https://www.apple.com/legal/privacy/">Apple 개인정보 처리방침</a>에 따라 보관하며, 개발자는 볼 수 없습니다. 서명·AI 대화 기록·앱 설정·API 키는 iCloud로 보내지 않습니다. 끄면 iCloud의 노트를 Mac으로 내려받아 Mac의 보관함을 씁니다(iCloud에 남은 파일은 Finder나 시스템 설정 &gt; Apple 계정 &gt; iCloud에서 지울 수 있습니다).</p>
 
   <h2>3. AI 기능을 쓸 때 전송되는 정보</h2>
   <p>AI 기능은 선택 사항이며, 사용자가 직접 발급한 API 키로 사용자가 고른 AI 회사에 연결합니다. 처음 사용하기 전에 앱이 무엇이 전송되는지 안내하고 동의를 받으며, 동의하기 전에는 아무것도 전송하지 않습니다.</p>
@@ -125,7 +128,7 @@
   </header>
 
   <div class="box">
-    <p>Clean PDF does not collect your personal information. Your notes and settings stay on your Mac and are never sent to the developer. Only when you use AI features, and only after you agree, the content needed for an answer is sent directly to the AI company you chose.</p>
+    <p>Clean PDF does not collect your personal information. Your notes and settings stay on your Mac (and in your own iCloud if you turn on iCloud Sync) and are never sent to the developer. Only when you use AI features, and only after you agree, the content needed for an answer is sent directly to the AI company you chose.</p>
   </div>
 
   <h2>1. Information the developer collects</h2>
@@ -139,6 +142,9 @@
     <li>Your AI API keys, stored in the macOS Keychain. They never leave the app except to authenticate requests to that AI company.</li>
   </ul>
   <p>This information is removed when you delete it in the app or delete the app. You can delete all AI conversations in Settings &gt; AI &gt; History.</p>
+
+  <h2>2-1. When you turn on iCloud Sync</h2>
+  <p>Settings &gt; General &gt; iCloud Sync is off by default. When you turn it on, your PDFs, annotations, folders and Trash are stored in the iCloud of your Apple Account and kept in sync with your other Macs signed in to the same account. Apple stores this data under its iCloud terms and the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>; the developer cannot see it. Signatures, AI history, app settings and API keys are not sent to iCloud. If you turn it off, your iCloud notes are downloaded to your Mac and the app uses its local library again (files left in iCloud can be removed in System Settings &gt; Apple Account &gt; iCloud).</p>
 
   <h2>3. Information sent when you use AI features</h2>
   <p>AI features are optional and connect to the AI company you choose, using an API key you obtained yourself. Before first use, the app explains what will be sent and asks for your consent. Nothing is sent before you agree.</p>
